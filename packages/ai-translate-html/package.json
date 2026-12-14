@@ -50,8 +50,8 @@
   },
   "dependencies": {
     "@ai-translate/core": "workspace:*",
-    "globby": "16.2.4",
-    "node-html-parser": "9.0.4"
+    "globby": "17.0.0",
+    "node-html-parser": "9.0.17"
   },
   "engines": {
     "node": ">=20.19.0"
