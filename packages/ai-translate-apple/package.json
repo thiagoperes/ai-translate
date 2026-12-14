@@ -52,8 +52,8 @@
     "@ai-translate/core": "workspace:*",
     "@ai-translate/integrations": "workspace:*",
     "@ai-translate/message-formats": "workspace:*",
-    "globby": "16.2.4",
-    "ignore": "7.0.5"
+    "globby": "17.0.0",
+    "ignore": "7.0.17"
   },
   "engines": {
     "node": ">=20.19.0"
